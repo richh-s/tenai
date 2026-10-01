@@ -2200,6 +2200,8 @@ async def api_system_status():
     # Task count from task DB
     try:
         from task_db import query_tasks
+import utils.transport
+import utils.session
         total_tasks = query_tasks(count_only=True)
     except Exception:
         total_tasks = 0
